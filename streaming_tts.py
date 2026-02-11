@@ -50,7 +50,7 @@ all_chunks = []
 chunk_count = 0
 for result in model.generate_custom_voice(
     text=text,
-    speaker="Aiden",
+    speaker="ono_anna",
     language="Japanese",
     instruct="落ち着いた声で、はっきりとした発音。",
     stream=True,
